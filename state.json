@@ -56,7 +56,7 @@
       "url": "https://patrick-agnellet.com/boutique/atelier-galette-des-rois-06-02-2027/"
     },
     "77127": {
-      "in_stock": true,
+      "in_stock": false,
       "name": "Atelier Macaronnade aux fruits – 20/02/2027",
       "url": "https://patrick-agnellet.com/boutique/atelier-macaronnade-aux-fruits-20-02-2027/"
     },
@@ -81,7 +81,7 @@
       "url": "https://patrick-agnellet.com/boutique/atelier-chocolats-de-paques-20-03-2027/"
     },
     "77135": {
-      "in_stock": true,
+      "in_stock": false,
       "name": "Atelier Entremets aux fruits – 03/04/2027",
       "url": "https://patrick-agnellet.com/boutique/atelier-entremets-aux-fruits-03-04-2027/"
     }
